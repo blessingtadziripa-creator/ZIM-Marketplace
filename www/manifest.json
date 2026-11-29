@@ -1,0 +1,22 @@
+{
+  "name": "ZIM Marketplace",
+  "short_name": "ZimMarket",
+  "description": "USD marketplace across all 10 provinces of Zimbabwe with unit and bulk listings, escrow protection, and courier or collection point options.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#1B5E20",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
